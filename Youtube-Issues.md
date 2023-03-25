@@ -17,13 +17,21 @@ Click on Purge all cache, and then Update now.
 Click on My filterlists Tab.
 Add the following filter rules (one rule per line).
 Or alternatively just add Fanboy Annoyances filter List, which has these rules.
-`||music.youtube.com^$csp=worker-src 'none'
+`
+||music.youtube.com^$csp=worker-src 'none'
+
 ||www.youtube.com^$csp=worker-src 'none'
+
 youtube.com##+js(json-prune, 2.playerResponse.adPlacements playerResponse.adPlacements playerResponse.playerAds adPlacements playerAds)
+
 youtube.com##+js(json-prune, 2.playerResponse.adPlacements)
+
 youtube.com##+js(json-prune, playerResponse.adPlacements)
+
 youtube.com##+js(json-prune, playerResponse.playerAds)
-youtube.com##+js(set, ytInitialPlayerResponse.adPlacements, null)`
+
+youtube.com##+js(set, ytInitialPlayerResponse.adPlacements, null)
+`
 
 Brave:
 
