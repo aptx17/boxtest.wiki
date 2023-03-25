@@ -9,6 +9,7 @@ Chrome/Brave: chrome://settings/onStartup -> Open New Tab on startup (to prevent
 Add the filter rules from below into your Browser/extension. (See the headings, uBlock Origin, Brave and Adblock Plus)
 Refresh the Youtube website, and re-login (since clearing cookies)
 Once these are done ^. Hopefully the youtube ads are gone
+
 uBLock Origin:
 
 uBO menu -> Open Dashboard -> Filterlists.
@@ -16,13 +17,14 @@ Click on Purge all cache, and then Update now.
 Click on My filterlists Tab.
 Add the following filter rules (one rule per line).
 Or alternatively just add Fanboy Annoyances filter List, which has these rules.
-||music.youtube.com^$csp=worker-src 'none'
+`||music.youtube.com^$csp=worker-src 'none'
 ||www.youtube.com^$csp=worker-src 'none'
 youtube.com##+js(json-prune, 2.playerResponse.adPlacements playerResponse.adPlacements playerResponse.playerAds adPlacements playerAds)
 youtube.com##+js(json-prune, 2.playerResponse.adPlacements)
 youtube.com##+js(json-prune, playerResponse.adPlacements)
 youtube.com##+js(json-prune, playerResponse.playerAds)
-youtube.com##+js(set, ytInitialPlayerResponse.adPlacements, null)
+youtube.com##+js(set, ytInitialPlayerResponse.adPlacements, null)`
+
 Brave:
 
 Open brave://adblock
